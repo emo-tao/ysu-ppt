@@ -1,0 +1,172 @@
+{
+  "title": "桌面分层架的装配偏差分析",
+  "course": "项目答辩",
+  "subtitle": "单侧多留的 5 mm 够用吗？",
+  "byline": "虚构教学案例，分工与数据均为演示设定",
+  "chapters": [
+    "设计任务",
+    "方案与计算",
+    "验证计划"
+  ],
+  "slides": [
+    {
+      "kind": "cover",
+      "note": "今天用一个虚构的桌面分层架项目，说明装配偏差怎样影响收纳盒两侧的空间。"
+    },
+    {
+      "kind": "profile",
+      "section": "1.1",
+      "title": "设计任务是让收纳盒两侧都留够空间",
+      "image": "../diagrams/shelf.png",
+      "alt": "深蓝支板和浅色顶板围成的空间内放着橙色收纳盒",
+      "facts": [
+        ["设计对象", "一块顶板、两块支板和一个收纳盒"],
+        ["工作范围", "选定支板位置，计算单侧间隙"],
+        ["当前阶段", "方案设计，尚未制作实物"],
+        ["判断依据", "盒子居中时，单侧间隙至少为 10 mm"]
+      ],
+      "insight": "固定顶板和盒子的尺寸，只调整两块支板离边缘的距离。",
+      "rows": [
+        ["部件", "尺寸项", "名义值"],
+        ["顶板", "宽度", "340 mm"],
+        ["单块支板", "厚度", "10 mm"],
+        ["收纳盒", "外宽", "280 mm"]
+      ],
+      "metrics": [
+        ["目标间隙", "≥ 10 mm"],
+        ["所需净宽", "≥ 300 mm"],
+        ["备选方案", "2 种"]
+      ],
+      "source": "虚构教学案例 · 名义尺寸",
+      "sources": ["本例人为设定目标间隙，未引用人体尺寸标准。"],
+      "note": "这次只讨论宽度方向，表里的三项尺寸在两个方案中保持不变。"
+    },
+    {
+      "kind": "record",
+      "section": "1.2",
+      "title": "比较两种安装位置时，先统一量法",
+      "groups": [
+        ["内缩量", "从顶板边缘量到同侧支板的外侧面，左右取相同的设计值。"],
+        ["架内净宽", "量两块支板内侧面之间的距离，支板厚度不计入可用空间。"],
+        ["单侧间隙", "将盒子放在两支板正中，取净宽与盒宽差值的一半。"]
+      ],
+      "figures": [
+        {"image": "../diagrams/front-a.png", "caption": "方案 A　每侧内缩 15 mm"},
+        {"image": "../diagrams/front-b.png", "caption": "方案 B　每侧内缩 5 mm"}
+      ],
+      "source": "虚构教学案例 · 两张正视图比例相同",
+      "note": "看右边两张图，内缩量从支板外侧量，净宽则从支板内侧量。"
+    },
+    {
+      "kind": "project",
+      "section": "2.1",
+      "title": "将两块支板分别向外移动 10 mm",
+      "summary": [
+        "在顶板宽度不变的条件下，给收纳盒两侧各留出至少 10 mm。",
+        "我绘制了装配示意图，并计算两种支板位置下的间隙。",
+        "方案 B 的名义单侧间隙为 15 mm，比目标多 5 mm。"
+      ],
+      "figures": [
+        {"image": "../diagrams/exploded.png", "caption": "顶板与支板的装配关系"},
+        {"image": "../diagrams/support.png", "caption": "支板厚 10 mm"},
+        {"image": "../diagrams/box.png", "caption": "盒子宽 280 mm"}
+      ],
+      "emphasis": ["名义单侧间隙"],
+      "source": "虚构教学案例 · 分工为演示设定",
+      "sources": ["方案 B 的内缩量为 5 mm，每侧支板厚度为 10 mm。"],
+      "note": "我把支板从每侧内缩十五毫米改成五毫米，再检查盒子两边还剩多少空间。"
+    },
+    {
+      "kind": "sequence",
+      "section": "2.1",
+      "title": "装配顺序决定了哪些尺寸要先核对",
+      "figures": [
+        {"heading": "确定顶板", "image": "../diagrams/top.png", "caption": "固定外宽 340 mm"},
+        {"heading": "定位支板", "image": "../diagrams/pair.png", "caption": "两侧各内缩 5 mm"},
+        {"heading": "形成架体", "image": "../diagrams/empty.png", "caption": "名义净宽 310 mm"},
+        {"heading": "放入盒子", "image": "../diagrams/insertion.png", "caption": "盒宽按 280 mm 计"},
+        {"heading": "调整居中", "image": "../diagrams/centered.png", "caption": "对齐盒与架内的中心线"},
+        {"heading": "检查两侧", "image": "../diagrams/gaps.png", "caption": "左右各留 15 mm"}
+      ],
+      "insight": "先确定支板内侧的位置，再按实际净宽给盒子找中心。",
+      "source": "虚构教学案例 · 装配过程示意",
+      "note": "图中上排先确定架子的内部空间，下排再放入盒子并检查两边。"
+    },
+    {
+      "kind": "results",
+      "section": "2.2",
+      "title": "把两项不利偏差叠加后，每侧还剩 12 mm",
+      "labels": ["假设偏差", "计算方法", "计算结果"],
+      "summary": [
+        "假设两块支板各向内偏 2 mm，同时盒子比名义宽度多 2 mm。",
+        "净宽降至 306 mm，盒宽增至 282 mm，居中后将差值平分。",
+        "此时每侧比目标多 2 mm，尚未考虑盒子偏放。"
+      ],
+      "figures": [
+        {"image": "../diagrams/internal-span.png", "caption": "架内净宽减少 4 mm"},
+        {"image": "../diagrams/box-span.png", "caption": "盒子外宽增加 2 mm"},
+        {"image": "../diagrams/reduced.png", "caption": "盒子在缩窄的架内居中"}
+      ],
+      "metrics": [
+        {"label": "名义单侧间隙", "value": "15 mm", "detail": "净宽 310，盒宽 280"},
+        {"label": "偏差下的间隙", "value": "12 mm", "detail": "净宽 306，盒宽 282"}
+      ],
+      "emphasis": ["每侧比目标多 2 mm"],
+      "source": "虚构教学案例 · 尺寸单位为 mm，未做实测",
+      "sources": ["名义间隙为 (310 − 280) ÷ 2 = 15 mm。", "假设偏差下的间隙为 (306 − 282) ÷ 2 = 12 mm。"],
+      "note": "两块支板合计占去四毫米，盒子又多占两毫米，所以每侧间隙减少三毫米。"
+    },
+    {
+      "kind": "showcase",
+      "section": "2.3",
+      "title": "盒子向右偏 3 mm，右侧就不达标",
+      "experiences": [
+        {
+          "heading": "居中放置",
+          "image": "../diagrams/offset-0.png",
+          "role": "中心线重合",
+          "action": "净宽 306 mm，盒宽 282 mm，两侧平分剩余空间。",
+          "outcome": "左 12 mm，右 12 mm"
+        },
+        {
+          "heading": "向右偏 2 mm",
+          "image": "../diagrams/offset-2.png",
+          "role": "右侧达到下限",
+          "action": "右侧减 2 mm，左侧增 2 mm。",
+          "outcome": "左 14 mm，右 10 mm"
+        },
+        {
+          "heading": "向右偏 3 mm",
+          "image": "../diagrams/offset-3.png",
+          "role": "右侧低于下限",
+          "action": "右侧间隙比目标少 1 mm。",
+          "outcome": "左 15 mm，右 9 mm"
+        }
+      ],
+      "source": "虚构教学案例 · 两端局部放大，蓝色为支板，橙色为盒子",
+      "sources": ["偏移量增加多少，偏向一侧的间隙就减少多少。"],
+      "note": "把盒子向右挪三毫米，右侧的间隙就从十二毫米减到九毫米。"
+    },
+    {
+      "kind": "roadmap",
+      "section": "3.1",
+      "title": "先量尺寸，再决定是否增加居中导向",
+      "basisTitle": "现有判断",
+      "basis": "方案 B 在假设偏差下只允许再偏放 2 mm。",
+      "stages": [
+        {"heading": "第一步　测量", "goal": "制作样件后，量取前后净宽和盒子最大外宽。", "output": "尺寸记录表"},
+        {"heading": "第二步　试放", "goal": "重复取放盒子，记录每次较窄一侧的间隙。", "output": "最小间隙记录"},
+        {"heading": "第三步　决策", "goal": "若间隙不足，比较增加导向和调整尺寸两种方案。", "output": "改进方案对照表"}
+      ],
+      "source": "虚构教学案例 · 待执行的验证计划",
+      "note": "下一步先测样件的尺寸和放置偏移，再根据最小间隙决定是否改结构。"
+    },
+    {
+      "kind": "closing",
+      "title": "谢谢聆听",
+      "subtitle": "方案 B 可作为样件设计，实际间隙还需验证。",
+      "byline": "",
+      "note": "我的建议是先用方案 B 制作样件，重点观察盒子在反复取放后会偏多少。"
+    }
+  ]
+}

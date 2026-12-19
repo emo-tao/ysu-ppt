@@ -1,0 +1,4 @@
+interface:
+  display_name: "工科汇报助手"
+  short_description: "按材料制作可编辑的工科汇报 PPT，核对数字和出处，逐页写入讲稿"
+  default_prompt: "用 $ysu-ppt 把我提供的材料整理成可编辑的工科汇报 PPT，核对关键数据和单位，每页写一句口语讲稿并单列来源。"
