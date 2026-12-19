@@ -1,0 +1,23 @@
+# Keep local drafts, source files and exports out of commits.
+/output/
+/private/
+/assets/
+/work/
+*.ppt
+*.pptx
+*.potx
+*.pptm
+*.pdf
+*.docx
+*.xlsx
+*.zip
+*.log
+~$*
+.env
+.env.*
+.venv/
+__pycache__/
+*.py[cod]
+node_modules/
+.DS_Store
+Thumbs.db
